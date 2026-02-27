@@ -1,0 +1,90 @@
+Font: registered '/usr/share/vice/common/C64_Pro_Mono-STYLE.ttf'.
+Font: registered '/usr/share/vice/common/PetMe1282Y.ttf'.
+Font: registered '/usr/share/vice/common/PetMe128.ttf'.
+Font: registered '/usr/share/vice/common/PetMe2X.ttf'.
+Font: registered '/usr/share/vice/common/PetMe2Y.ttf'.
+Font: registered '/usr/share/vice/common/PetMe642Y.ttf'.
+Font: registered '/usr/share/vice/common/PetMe64.ttf'.
+Font: registered '/usr/share/vice/common/PetMe.ttf'.
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x69a1054d
+Main: command line was: /usr/bin/x64sc
+Main: VICE system file directory: '/usr/share/vice'.
+Main: VICE system file search path: '/home/ip/.local/share/vice:/usr/bin:/usr/share/vice'.
+Sysfile: Loading `/usr/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/usr/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/usr/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/usr/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+Sysfile: Loading `/usr/share/vice/DRIVES/dos1571-310654-05.bin'.
+Sysfile: Loading `/usr/share/vice/DRIVES/dos1581-318045-02.bin'.
+VIC-II: Initializing chip model "MOS8565" (63 cycles per line, 312 raster lines).
+Window: Chip 'VICII' using GTK3 backend 'OpenGL'.
+OpenGL: Obtained OpenGL 4.6 context  
+OpenGL: Loading vertex shader: /usr/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /usr/share/vice/GLSL/builtin.frag
+OpenGL: Loading vertex shader: /usr/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /usr/share/vice/GLSL/builtin-interlaced.frag
+OpenGL: Loading vertex shader: /usr/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /usr/share/vice/GLSL/bicubic.frag
+OpenGL: Loading vertex shader: /usr/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /usr/share/vice/GLSL/bicubic-interlaced.frag
+Sound: Available sound devices: pulse alsa dummy dump fs wav voc iff aiff soundmovie
+evdev Joystick: Initializing Linux evdev joystick driver.
+Joystick: Warning - Failed to open `/home/ip/.config/vice/gtk3-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+Keymap: Loading keymap `/usr/share/vice/C64/gtk3_sym.vkm'.
+Hotkeys: parsing default file '/usr/share/vice/hotkeys/hotkeys.vhk' for machine C64
+Main CPU: 
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 0257. Emulation of memory corruption is disabled.
+Sound: Opened device `pulse', speed 48000Hz, fragment size 5.33ms, buffer size 32.00ms, stereo
+Sound: reSID: MOS8580, filter on, sampling rate 48000Hz - resampling, pass to 21600Hz
+Sound: reSID: MOS8580, filter on, sampling rate 48000Hz - resampling, pass to 21600Hz
+VSync: Sync reset
+Unit 8: RESET.
+Unit 9: RESET.
+Unit 10: RESET.
+Sysfile: Loading `/usr/share/vice/DRIVES/dos1571-310654-05.bin'.
+Unit 8: RESET.
+Unit 9: RESET.
+Writing configuration file `/home/ip/.config/vice/vicerc'.
+
+Configure Flags:
+--disable-ffmpeg --disable-sdl2ui --enable-gtk3ui --enable-x64 --with-gif --libdir=/usr/lib --prefix=/usr
+
+Resources with non default values:
+LogFileName="/home/ip/C64/Programming/Programs/C64-DeviceInfo/bin/deviceinfo-autostart.prg-vice.log"
+SaveResourcesOnExit=1
+ConfirmOnExit=0
+Window0Height=988
+Window0Width=1225
+Window0Xpos=251
+Window0Ypos=88
+SoundOutput=2
+Sid2AddressStart=54304
+VICIIFilter=0
+VICIIVSync=0
+SidStereo=1
+REUfilename="/home/ip/C64/REU-1M.img"
+REUsize=1024
+REU=1
+DriveSoundEmulation=1
+DriveSoundEmulationVolume=622
+Drive8Type=1571
+Drive9Type=1571
+Drive10Type=1581
+
+reconstructed commandline options (might be incomplete):
+-default -logfile "/home/ip/C64/Programming/Programs/C64-DeviceInfo/bin/deviceinfo-autostart.prg-vice.log" +confirmonexit -saveres -windowxpos "251" -windowypos "88" -windowwidth "1225" -windowheight "988" -soundoutput "2" -VICIIfilter "0" +VICIIvsync -sidextra "1" -sid2address "54304" -drive8type "1571" -drive9type "1571" -drive10type "1581" -drivesound -drivesoundvolume "622" -reu -reusize "1024" -reuimage "/home/ip/C64/REU-1M.img"
+
+Writing configuration file `/home/ip/.config/vice/vicerc'.
+VIC-II: VSP Bug: safe channels are: 0146. Emulation of memory corruption is disabled.

@@ -1,0 +1,14 @@
+Output dir: /home/ip/C64/Programming/Programs/C64-DeviceInfo/bin
+parsing
+flex pass 1
+flex pass 2
+Output pass
+Writing prg file: deviceinfo-autostart.prg
+
+Memory Map
+----------
+Default-segment:
+  $0801-$080e Unnamed
+  $6000-$7e2f Unnamed
+
+Writing Symbol file: deviceinfo-autostart.sym
